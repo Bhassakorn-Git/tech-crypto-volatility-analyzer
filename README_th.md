@@ -1,6 +1,6 @@
 # Tech Stock & Crypto Volatility Analyzer (ระบบวิเคราะห์ความเสี่ยงและผลตอบแทนหุ้นเทคและคริปโต)
 
-**ภาษา:** [English](https://www.google.com/search?q=README_Project2.md) | ภาษาไทย
+**ภาษา:** [English](https://www.google.com/search?q=README.md) | ภาษาไทย
 
 โปรเจกต์ Data Pipeline ภาษา Python สำหรับวิเคราะห์และเปรียบเทียบ **อัตราผลตอบแทนรวม 1 ปี (Total Return)**, **ความผันผวนรายปี (Annualized Volatility)**, **จุดร่วงหนักสุดจากยอดดอย (Maximum Drawdown)** และ **Sharpe Ratio** ของหุ้นเทคโนโลยีสหรัฐฯ ชั้นนำ 5 ตัว (`AAPL`, `MSFT`, `NVDA`, `GOOGL`, `AMZN`) เทียบกับคริปโตเคอร์เรนซี 2 เหรียญหลัก (`BTC`, `ETH`)
 
