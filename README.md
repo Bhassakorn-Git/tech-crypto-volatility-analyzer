@@ -1,6 +1,6 @@
 # Tech Stock & Crypto Volatility Analyzer
 
-**Language:** English | [ภาษาไทย (Thai)](https://www.google.com/search?q=README_th.md)
+**Language:** English | [ภาษาไทย (Thai)](README_th.md)
 
 A reproducible Python quantitative finance pipeline that compares **1-year total return**, **annualized volatility**, **maximum peak-to-trough drawdown**, and **Sharpe ratio** across 5 mega-cap US technology stocks (`AAPL`, `MSFT`, `NVDA`, `GOOGL`, `AMZN`) and 2 major cryptocurrencies (`BTC`, `ETH`).
 
